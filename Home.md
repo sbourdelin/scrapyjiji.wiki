@@ -1,1 +1,1 @@
-![map](https://dl.dropboxusercontent.com/u/3097210/map.png)Welcome to the scrapyjiji wiki!
+![map](https://dl.dropboxusercontent.com/u/3097210/map_qc.png)Welcome to the scrapyjiji wiki!
